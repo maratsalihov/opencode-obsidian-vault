@@ -1,0 +1,32 @@
+{
+  "name": "opencode-obsidian-vault",
+  "version": "1.0.0",
+  "description": "Obsidian Vault Integration for OpenCode - Read, write, edit, and search your Obsidian vault from OpenCode AI agent",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "npx esbuild src/index.ts --outfile=dist/index.js --platform=node --format=esm --bundle --external:@opencode-ai/plugin --external:glob --external:fs --external:path",
+    "dev": "npx esbuild src/index.ts --outfile=dist/index.js --platform=node --format=esm --bundle --external:@opencode-ai/plugin --external:glob --external:fs --external:path --watch"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "obsidian",
+    "vault",
+    "ai-agent"
+  ],
+  "author": "Marat Salikhov",
+  "license": "MIT",
+  "dependencies": {
+    "@opencode-ai/plugin": "^1.0.0"
+  },
+  "devDependencies": {
+    "bun-types": "latest",
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.19.0",
+    "glob": "^11.0.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
